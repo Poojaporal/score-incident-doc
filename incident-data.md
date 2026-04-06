@@ -1,7 +1,7 @@
 ---
 name: score-job-monitoring-incident-management
 description: >
-  Use this skill for monitoring scheduled jobs, identifying failures, analyzing incidents, and performing rerun or recovery actions in SCORE environments (AS400 / MBS001 PROD). Trigger when a ticket involves job failures, abnormal job execution, missing outputs, or dependency issues. Covers end-to-end workflow including job monitoring, incident identification, root cause analysis, resolution, rerun, and validation. Always use this skill when the user mentions: "job failure", "job not completed", "MSGW", "abnormal end", "job rerun", "dependency issue", "AS400 job", "batch job failure".
+  Use this skill for monitoring scheduled jobs, identifying failures, analyzing error, and performing rerun or recovery actions in SCORE environments (AS400 / MBS001 PROD). Trigger when a ticket involves job failures, abnormal job execution, missing outputs, or dependency issues. Covers end-to-end workflow including job monitoring, incident identification, root cause analysis, resolution, rerun, and validation. Always use this skill when the user mentions: "job failure", "job not completed", "MSGW", "abnormal end", "job rerun", "dependency issue", "AS400 job", "batch job failure".
 ---
  
 # SCORE Job Monitoring & Incident Management Skill
